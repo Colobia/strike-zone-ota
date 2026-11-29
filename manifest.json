@@ -1,9 +1,9 @@
 {
-    "versionCode":  93,
-    "versionName":  "1.66.0",
-    "zipUrl":  "https://github.com/Colobia/strike-zone-ota/releases/download/ota-v93/update_v1.66.0.zip",
-    "sizeBytes":  16244217,
-    "sha256":  "80c0a1d0874ece0ecfefb9d2fc90fa6ad53b43fea4ffbe727d87e94414d0ff9c",
+    "versionCode":  94,
+    "versionName":  "1.67.0",
+    "zipUrl":  "https://github.com/Colobia/strike-zone-ota/releases/download/ota-v94/update_v1.67.0.zip",
+    "sizeBytes":  16250352,
+    "sha256":  "f749aa73249dff2b0e298d9a66c78e58c58840006eed7e84d9fc8738524dce97",
     "mandatory":  true,
-    "updatedAt":  "2026-11-28T21:53:49.7440296-03:00"
+    "updatedAt":  "2026-11-28T22:07:09.1447433-03:00"
 }
