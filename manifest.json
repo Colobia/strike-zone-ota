@@ -1,9 +1,9 @@
 {
-    "versionCode":  127,
+    "versionCode":  128,
     "versionName":  "minor",
-    "zipUrl":  "https://github.com/Colobia/strike-zone-ota/releases/download/ota-v127/update_vminor.zip",
-    "sizeBytes":  23828855,
-    "sha256":  "ae567ae26f6dc68d99a916573e780521b9fc3d2b2a727b9ed84cbd4a8a5930b9",
+    "zipUrl":  "https://github.com/Colobia/strike-zone-ota/releases/download/ota-v128/update_vminor.zip",
+    "sizeBytes":  24534381,
+    "sha256":  "6d4069180749cc4942ee28bf7075c8912bce4967325629e52ddd08a22c3c8254",
     "mandatory":  true,
-    "updatedAt":  "2026-11-30T15:00:11.8574028-03:00"
+    "updatedAt":  "2026-12-03T16:47:16.7246088-03:00"
 }
